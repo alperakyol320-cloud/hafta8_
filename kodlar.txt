@@ -1,0 +1,6 @@
+select * from urunler
+inner join kategoriler
+on kategoriler.category_id=urunler.category_id
+where list_price>(select avg(list_price)
+from urunler)
+order bu list_price
